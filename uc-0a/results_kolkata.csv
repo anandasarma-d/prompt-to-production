@@ -1,0 +1,16 @@
+complaint_id,category,priority,reason,flag
+KM-202401,Heritage Damage,Low,Description contains: heritage.,
+KM-202402,Road Damage,Low,Description contains: road/crack/footpath.,
+KM-202405,Other,Low,Description contains: ambiguous.,NEEDS_REVIEW
+KM-202409,Pothole,Low,Description contains: pothole.,
+KM-202410,Pothole,Low,Description contains: pothole.,
+KM-202411,Pothole,Standard,Description contains: pothole.,
+KM-202415,Road Damage,Low,Description contains: road/crack/footpath.,
+KM-202418,Waste,Low,Description contains: waste/garbage.,
+KM-202421,Road Damage,Urgent,"Description contains: hospital, road/crack/footpath, fell.",
+KM-202422,Road Damage,Standard,Description contains: road/crack/footpath.,
+KM-202426,Heritage Damage,Low,Description contains: heritage.,
+KM-202430,Road Damage,Low,Description contains: road/crack/footpath.,
+KM-202434,Heritage Damage,Low,Description contains: heritage.,
+KM-202436,Streetlight,Low,Description contains: light.,
+KM-202438,Heritage Damage,Low,Description contains: heritage.,
