@@ -1,0 +1,16 @@
+complaint_id,category,priority,reason,flag
+AM-202401,Other,Low,Description contains: ambiguous.,NEEDS_REVIEW
+AM-202402,Other,Standard,Description contains: ambiguous.,NEEDS_REVIEW
+AM-202405,Other,Standard,Description contains: ambiguous.,NEEDS_REVIEW
+AM-202406,Heat Hazard,Low,Description contains: heat.,
+AM-202407,Other,Urgent,"Description contains: child, ambiguous.",NEEDS_REVIEW
+AM-202410,Pothole,Low,Description contains: pothole.,
+AM-202414,Other,Low,Description contains: ambiguous.,NEEDS_REVIEW
+AM-202417,Waste,Low,Description contains: waste/garbage.,
+AM-202421,Noise,Low,Description contains: noise/music.,
+AM-202424,Road Damage,Low,Description contains: road/crack/footpath.,
+AM-202429,Other,Low,Description contains: ambiguous.,NEEDS_REVIEW
+AM-202431,Heritage Damage,Standard,Description contains: heritage.,
+AM-202435,Heat Hazard,Low,Description contains: heat.,
+AM-202444,Waste,Standard,Description contains: waste/garbage.,
+AM-202445,Other,Low,Description contains: ambiguous.,NEEDS_REVIEW
